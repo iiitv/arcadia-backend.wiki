@@ -8,7 +8,8 @@ Arcadia-backend is the Rest-API-based backend server for Arcadia's website where
 
 ## Getting Started
 
-To get started, first take a look at our [User Description](https://github.com/iiitv/club_calender/wiki/User-description) guide to understand the basic outline of the project.
+To get started, first take a look at our [User Description](https://github.com/iiitv/arcadia-backend/wiki/User-Description) guide to understand the basic outline of the project.
+To understand different models and their association look at [Models](https://github.com/iiitv/arcadia-backend/wiki/Models)
 
 ## Resources
 
